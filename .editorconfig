@@ -1,0 +1,25 @@
+# Einheitliche Schreibweise in jedem Editor (Visual Studio, Rider, VS Code)
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[*.{cs,shader,hlsl,cginc,compute}]
+indent_style = space
+indent_size = 4
+
+[*.{json,asmdef,md,sh,py}]
+indent_style = space
+indent_size = 2
+
+[*.ps1]
+end_of_line = crlf
+indent_style = space
+indent_size = 4
+
+[*.meta]
+trim_trailing_whitespace = false
+insert_final_newline = false

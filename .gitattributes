@@ -1,0 +1,57 @@
+# Zeilenenden: Text liegt überall mit LF vor – im Repository und im Arbeitsordner, auf jedem System.
+# So sind die Dateien unter Windows und macOS Byte für Byte gleich (wichtig für Shell-Skripte, Datenlisten und mehrzeilige Zeichenketten im Code).
+* text=auto eol=lf
+
+# Quelltext
+*.cs        text diff=csharp
+*.shader    text
+*.hlsl      text
+*.cginc     text
+*.compute   text
+*.asmdef    text
+*.json      text
+*.md        text
+*.txt       text
+*.py        text
+*.swift     text
+*.sh        text eol=lf
+*.ps1       text eol=crlf
+*.inputactions text
+
+# Unity-Begleitdateien: klein, lesbar, immer LF (so schreibt Unity sie auf jedem System)
+*.meta      text eol=lf
+
+# Unity-Inhalte liegen in diesem Projekt binär vor (Editor-Einstellung „Force Binary“): nie als Text behandeln, nie zusammenführen.
+# Sie entstehen aus den Editor-Skripten – bei einem Konflikt wird neu erzeugt, nicht gemischt.
+*.unity     binary
+*.prefab    binary
+*.asset     binary
+*.mat       binary
+*.anim      binary
+*.controller binary
+*.physicMaterial binary
+*.lighting  binary
+*.terrainlayer binary
+*.mixer     binary
+*.renderTexture binary
+*.spriteatlas binary
+
+# Bilder, Klang, Modelle, Schriften
+*.png       binary
+*.jpg       binary
+*.jpeg      binary
+*.tga       binary
+*.exr       binary
+*.hdr       binary
+*.psd       binary
+*.wav       binary
+*.ogg       binary
+*.mp3       binary
+*.flac      binary
+*.fbx       binary
+*.obj       binary
+*.glb       binary
+*.ttf       binary
+*.otf       binary
+*.icns      binary
+*.ico       binary

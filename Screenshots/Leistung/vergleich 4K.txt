@@ -1,0 +1,17 @@
+Landeplatz:
+   heute                                19.4 ms  (Hauptthread 6.4, Renderthread 2.9, GPU 16.1)
+   heute mit Nachschärfung im Nahbereich   19.7 ms  (Hauptthread 6.8, Renderthread 3.0, GPU 19.5)
+   Einstellungen wie vor dem Umbau      28.1 ms  (Hauptthread 7.9, Renderthread 3.7, GPU 24.7)
+Stadtstrasse:
+   heute                                19.3 ms  (Hauptthread 5.7, Renderthread 2.3, GPU 18.1)
+   heute mit Nachschärfung im Nahbereich   21.9 ms  (Hauptthread 5.9, Renderthread 2.3, GPU 21.3)
+   Einstellungen wie vor dem Umbau      30.0 ms  (Hauptthread 7.7, Renderthread 3.3, GPU 30.6)
+Waldmitte:
+   heute                                28.6 ms  (Hauptthread 8.9, Renderthread 3.5, GPU 24.4)
+   heute mit Nachschärfung im Nahbereich   28.9 ms  (Hauptthread 8.8, Renderthread 3.6, GPU 24.7)
+   Einstellungen wie vor dem Umbau      39.1 ms  (Hauptthread 11.9, Renderthread 5.0, GPU 40.5)
+Zuhause:
+   heute                                33.1 ms  (Hauptthread 10.0, Renderthread 4.8, GPU 26.5)
+   heute mit Nachschärfung im Nahbereich   35.2 ms  (Hauptthread 10.1, Renderthread 4.9, GPU 34.5)
+   Einstellungen wie vor dem Umbau      41.8 ms  (Hauptthread 12.2, Renderthread 6.2, GPU 40.5)
+ENDE

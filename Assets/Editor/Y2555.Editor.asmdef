@@ -1,0 +1,21 @@
+{
+  "name": "Y2555.Editor",
+  "rootNamespace": "Y2555.EditorTools",
+  "references": [
+    "Y2555.Runtime",
+    "Unity.InputSystem",
+    "Unity.Cinemachine",
+    "Unity.RenderPipelines.Core.Runtime",
+    "Unity.RenderPipelines.Core.Editor",
+    "Unity.RenderPipelines.Universal.Runtime",
+    "Unity.RenderPipelines.Universal.Editor",
+    "Unity.AI.Navigation",
+    "Unity.AI.Navigation.Editor",
+    "Unity.Splines",
+    "Unity.Mathematics",
+    "Unity.ProBuilder",
+    "Unity.TextMeshPro",
+    "UnityEngine.UI"
+  ],
+  "includePlatforms": ["Editor"]
+}

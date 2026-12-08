@@ -1,0 +1,23 @@
+Anzeige 3840x2160, Tempo 60 m/s in 40 m Höhe
+Runde 1:
+Strecke 0: 48.0 FPS, längstes Bild 35 ms · Skala 1.00 (0 Wechsel), Takt 1/1 von 60 Hz (0 Wechsel), Rechenzeit mittel 0.0 ms, langsame Bilder 0.0 ms, MSAA 2, Verdeckung halb True
+Strecke 1: 48.5 FPS, längstes Bild 34 ms · Skala 1.00 (0 Wechsel), Takt 1/1 von 60 Hz (0 Wechsel), Rechenzeit mittel 0.0 ms, langsame Bilder 0.0 ms, MSAA 2, Verdeckung halb True
+Strecke 2: 55.5 FPS, längstes Bild 35 ms · Skala 1.00 (0 Wechsel), Takt 1/1 von 60 Hz (0 Wechsel), Rechenzeit mittel 0.0 ms, langsame Bilder 0.0 ms, MSAA 2, Verdeckung halb True
+Strecke 3: 58.4 FPS, längstes Bild 34 ms · Skala 1.00 (0 Wechsel), Takt 1/1 von 60 Hz (0 Wechsel), Rechenzeit mittel 0.0 ms, langsame Bilder 0.0 ms, MSAA 2, Verdeckung halb True
+Strecke 4: 46.2 FPS, längstes Bild 40 ms · Skala 1.00 (0 Wechsel), Takt 1/1 von 60 Hz (0 Wechsel), Rechenzeit mittel 0.0 ms, langsame Bilder 0.0 ms, MSAA 2, Verdeckung halb True
+Strecke 5: 32.7 FPS, längstes Bild 41 ms · Skala 1.00 (0 Wechsel), Takt 1/1 von 60 Hz (0 Wechsel), Rechenzeit mittel 0.0 ms, langsame Bilder 0.0 ms, MSAA 2, Verdeckung halb True
+      50 ms bei (-536, 500) · Abschnitte 11 02 12 22 13 
+Strecke 6: 46.6 FPS, längstes Bild 50 ms · Skala 1.00 (0 Wechsel), Takt 1/1 von 60 Hz (0 Wechsel), Rechenzeit mittel 0.0 ms, langsame Bilder 0.0 ms, MSAA 2, Verdeckung halb True
+Runde 1: 51.0 FPS, 1 Bilder über 50 ms, davon 0 über 100 ms
+Runde 2:
+      50 ms bei (-509, -161) · Abschnitte 01 11 21 02 12 
+Strecke 0: 52.5 FPS, längstes Bild 50 ms · Skala 1.00 (0 Wechsel), Takt 1/1 von 60 Hz (0 Wechsel), Rechenzeit mittel 0.0 ms, langsame Bilder 0.0 ms, MSAA 2, Verdeckung halb True
+Strecke 1: 48.8 FPS, längstes Bild 35 ms · Skala 1.00 (0 Wechsel), Takt 1/1 von 60 Hz (0 Wechsel), Rechenzeit mittel 0.0 ms, langsame Bilder 0.0 ms, MSAA 2, Verdeckung halb True
+Strecke 2: 56.8 FPS, längstes Bild 34 ms · Skala 1.00 (0 Wechsel), Takt 1/1 von 60 Hz (0 Wechsel), Rechenzeit mittel 0.0 ms, langsame Bilder 0.0 ms, MSAA 2, Verdeckung halb True
+Strecke 3: 58.5 FPS, längstes Bild 35 ms · Skala 1.00 (0 Wechsel), Takt 1/1 von 60 Hz (0 Wechsel), Rechenzeit mittel 0.0 ms, langsame Bilder 0.0 ms, MSAA 2, Verdeckung halb True
+Strecke 4: 46.4 FPS, längstes Bild 40 ms · Skala 1.00 (0 Wechsel), Takt 1/1 von 60 Hz (0 Wechsel), Rechenzeit mittel 0.0 ms, langsame Bilder 0.0 ms, MSAA 2, Verdeckung halb True
+Strecke 5: 33.1 FPS, längstes Bild 40 ms · Skala 1.00 (0 Wechsel), Takt 1/1 von 60 Hz (0 Wechsel), Rechenzeit mittel 0.0 ms, langsame Bilder 0.0 ms, MSAA 2, Verdeckung halb True
+Strecke 6: 46.8 FPS, längstes Bild 50 ms · Skala 1.00 (0 Wechsel), Takt 1/1 von 60 Hz (0 Wechsel), Rechenzeit mittel 0.0 ms, langsame Bilder 0.0 ms, MSAA 2, Verdeckung halb True
+Runde 2: 51.8 FPS, 1 Bilder über 50 ms, davon 0 über 100 ms
+ERGEBNIS Ruckler: 14768 Bilder in 287 s (51.4 FPS), 2 über 50 ms, davon 0 über 100 ms, längstes 50 ms
+ENDE

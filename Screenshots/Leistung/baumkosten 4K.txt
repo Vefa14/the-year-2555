@@ -1,0 +1,38 @@
+Anzeige 3840x2160, MSAA 2
+Volle Auflösung:
+   alles an                             28.3 ms  (Hauptthread 9.1, Renderthread 4.1, GPU 29.3)
+   Baumfeld: 9809 sichtbar (Stufen 35/102/354/657/8661), 3066 Tsd. Dreiecke; 351 Schattenwerfer, 499 Tsd. Dreiecke; 984 Aufrufe
+   ohne Bäume                           17.9 ms  (Hauptthread 5.7, Renderthread 1.4, GPU 19.1)
+   Bäume ohne Schattenwurf              27.1 ms  (Hauptthread 7.4, Renderthread 2.8, GPU 26.5)
+   Bäume ohne Vorpass                   30.3 ms  (Hauptthread 9.9, Renderthread 4.4, GPU 33.6)
+   Bäume ohne Farbpass                  33.7 ms  (Hauptthread 10.2, Renderthread 4.6, GPU 35.8)
+   Bäume nur als Schattenwerfer         38.7 ms  (Hauptthread 11.2, Renderthread 5.2, GPU 40.8)
+   ohne Fernbilder                      30.2 ms  (Hauptthread 8.4, Renderthread 3.6, GPU 31.8)
+   nur Fernbilder (mit allen Schatten)   20.8 ms  (Hauptthread 7.5, Renderthread 2.8, GPU 21.9)
+   ohne Stufen 0 und 1                  30.1 ms  (Hauptthread 8.7, Renderthread 3.7, GPU 31.8)
+   ohne Stufen 2 und 3                  23.7 ms  (Hauptthread 8.2, Renderthread 3.4, GPU 23.7)
+   ohne nahe Schattenwerfer             28.2 ms  (Hauptthread 8.7, Renderthread 3.8, GPU 30.2)
+   ohne mittlere Schattenwerfer         33.1 ms  (Hauptthread 9.9, Renderthread 4.4, GPU 35.7)
+   ohne ferne Schattenwerfer            30.0 ms  (Hauptthread 9.0, Renderthread 3.8, GPU 30.0)
+   ohne Reihenfolge nah-fern (Kamera)   27.5 ms  (Hauptthread 9.1, Renderthread 3.9, GPU 27.8)
+   ganz ohne Schatten                   22.8 ms  (Hauptthread 7.1, Renderthread 2.5, GPU 28.3)
+   ohne Gras                            28.9 ms  (Hauptthread 8.6, Renderthread 3.9, GPU 28.9)
+Halbe Auflösung (Skala 0,5):
+   alles an                             17.4 ms  (Hauptthread 8.3, Renderthread 3.8, GPU 17.8)
+   Baumfeld: 9809 sichtbar (Stufen 35/102/354/657/8661), 3066 Tsd. Dreiecke; 351 Schattenwerfer, 499 Tsd. Dreiecke; 984 Aufrufe
+   ohne Bäume                            9.5 ms  (Hauptthread 4.4, Renderthread 1.0, GPU 10.8)
+   Bäume ohne Schattenwurf              17.9 ms  (Hauptthread 7.0, Renderthread 2.6, GPU 17.1)
+   Bäume ohne Vorpass                   21.2 ms  (Hauptthread 9.5, Renderthread 4.4, GPU 25.3)
+   Bäume ohne Farbpass                  18.3 ms  (Hauptthread 8.2, Renderthread 3.4, GPU 18.9)
+   Bäume nur als Schattenwerfer         18.4 ms  (Hauptthread 8.0, Renderthread 3.5, GPU 18.7)
+   ohne Fernbilder                      17.7 ms  (Hauptthread 7.3, Renderthread 3.0, GPU 17.0)
+   nur Fernbilder (mit allen Schatten)   12.8 ms  (Hauptthread 7.0, Renderthread 2.8, GPU 14.2)
+   ohne Stufen 0 und 1                  18.1 ms  (Hauptthread 8.0, Renderthread 3.5, GPU 18.8)
+   ohne Stufen 2 und 3                  16.8 ms  (Hauptthread 8.2, Renderthread 3.3, GPU 20.1)
+   ohne nahe Schattenwerfer             17.7 ms  (Hauptthread 8.1, Renderthread 3.6, GPU 18.0)
+   ohne mittlere Schattenwerfer         19.2 ms  (Hauptthread 7.6, Renderthread 3.3, GPU 17.0)
+   ohne ferne Schattenwerfer            17.7 ms  (Hauptthread 7.6, Renderthread 3.2, GPU 17.7)
+   ohne Reihenfolge nah-fern (Kamera)   19.1 ms  (Hauptthread 9.0, Renderthread 3.9, GPU 19.4)
+   ganz ohne Schatten                   13.6 ms  (Hauptthread 6.7, Renderthread 2.4, GPU 14.7)
+   ohne Gras                            18.4 ms  (Hauptthread 7.8, Renderthread 3.6, GPU 17.6)
+ENDE

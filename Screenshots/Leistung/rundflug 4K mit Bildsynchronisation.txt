@@ -1,0 +1,25 @@
+Ort 0: 613 Roboter geladen, 481 Tiere
+FPS Ort 0: 42.1 (schlechtestes Bild 34.3 ms) · frei 43 FPS, Hauptthread 7.1 ms, GPU 23.7 ms, Lichter 272 · Skala 1.00 (0 Wechsel), Takt 1/1 von 60 Hz (0 Wechsel), Rechenzeit mittel 0.0 ms, langsame Bilder 0.0 ms, MSAA 2, Verdeckung halb True
+Ort 1: 613 Roboter geladen, 481 Tiere
+FPS Ort 1: 45.5 (schlechtestes Bild 34.7 ms) · frei 45 FPS, Hauptthread 6.1 ms, GPU 22.8 ms, Lichter 371 · Skala 1.00 (0 Wechsel), Takt 1/1 von 60 Hz (0 Wechsel), Rechenzeit mittel 0.0 ms, langsame Bilder 0.0 ms, MSAA 2, Verdeckung halb True
+Ort 2: 613 Roboter geladen, 481 Tiere
+FPS Ort 2: 49.0 (schlechtestes Bild 34.1 ms) · frei 49 FPS, Hauptthread 5.4 ms, GPU 20.4 ms, Lichter 467 · Skala 1.00 (0 Wechsel), Takt 1/1 von 60 Hz (0 Wechsel), Rechenzeit mittel 0.0 ms, langsame Bilder 0.0 ms, MSAA 2, Verdeckung halb True
+Ort 3: 699 Roboter geladen, 589 Tiere
+FPS Ort 3: 34.7 (schlechtestes Bild 34.5 ms) · frei 34 FPS, Hauptthread 8.5 ms, GPU 27.1 ms, Lichter 278 · Skala 1.00 (0 Wechsel), Takt 1/1 von 60 Hz (0 Wechsel), Rechenzeit mittel 0.0 ms, langsame Bilder 0.0 ms, MSAA 2, Verdeckung halb True
+Ort 4: 770 Roboter geladen, 658 Tiere
+FPS Ort 4: 51.0 (schlechtestes Bild 34.1 ms) · frei 49 FPS, Hauptthread 5.7 ms, GPU 18.5 ms, Lichter 236 · Skala 1.00 (0 Wechsel), Takt 1/1 von 60 Hz (0 Wechsel), Rechenzeit mittel 0.0 ms, langsame Bilder 0.0 ms, MSAA 2, Verdeckung halb True
+Ort 5: 608 Roboter geladen, 388 Tiere
+FPS Ort 5: 58.0 (schlechtestes Bild 33.5 ms) · frei 60 FPS, Hauptthread 5.0 ms, GPU 13.9 ms, Lichter 364 · Skala 1.00 (0 Wechsel), Takt 1/1 von 60 Hz (0 Wechsel), Rechenzeit mittel 0.0 ms, langsame Bilder 0.0 ms, MSAA 2, Verdeckung halb True
+Ort 6: 629 Roboter geladen, 532 Tiere
+FPS Ort 6: 52.0 (schlechtestes Bild 33.8 ms) · frei 50 FPS, Hauptthread 5.7 ms, GPU 17.6 ms, Lichter 227 · Skala 1.00 (0 Wechsel), Takt 1/1 von 60 Hz (0 Wechsel), Rechenzeit mittel 0.0 ms, langsame Bilder 0.0 ms, MSAA 2, Verdeckung halb True
+Ort 7: 580 Roboter geladen, 227 Tiere
+FPS Ort 7: 59.0 (schlechtestes Bild 33.4 ms) · frei 62 FPS, Hauptthread 4.7 ms, GPU 14.1 ms, Lichter 500 · Skala 1.00 (0 Wechsel), Takt 1/1 von 60 Hz (0 Wechsel), Rechenzeit mittel 0.0 ms, langsame Bilder 0.0 ms, MSAA 2, Verdeckung halb True
+Ort 8: 464 Roboter geladen, 191 Tiere
+FPS Ort 8: 57.0 (schlechtestes Bild 33.8 ms) · frei 58 FPS, Hauptthread 5.0 ms, GPU 15.3 ms, Lichter 413 · Skala 1.00 (0 Wechsel), Takt 1/1 von 60 Hz (0 Wechsel), Rechenzeit mittel 0.0 ms, langsame Bilder 0.0 ms, MSAA 2, Verdeckung halb True
+Ort 9: 699 Roboter geladen, 589 Tiere
+FPS Ort 9: 36.0 (schlechtestes Bild 34.4 ms) · frei 36 FPS, Hauptthread 8.2 ms, GPU 25.6 ms, Lichter 277 · Skala 1.00 (0 Wechsel), Takt 1/1 von 60 Hz (0 Wechsel), Rechenzeit mittel 0.0 ms, langsame Bilder 0.0 ms, MSAA 2, Verdeckung halb True
+Ort 10: 617 Roboter geladen, 493 Tiere
+FPS Ort 10: 52.6 (schlechtestes Bild 33.8 ms) · frei 54 FPS, Hauptthread 6.1 ms, GPU 16.6 ms, Lichter 241 · Skala 1.00 (0 Wechsel), Takt 1/1 von 60 Hz (0 Wechsel), Rechenzeit mittel 0.0 ms, langsame Bilder 0.0 ms, MSAA 2, Verdeckung halb True
+Ort 11: 580 Roboter geladen, 227 Tiere
+FPS Ort 11: 58.5 (schlechtestes Bild 50.0 ms) · frei 66 FPS, Hauptthread 4.9 ms, GPU 14.3 ms, Lichter 500 · Skala 1.00 (0 Wechsel), Takt 1/1 von 60 Hz (0 Wechsel), Rechenzeit mittel 0.0 ms, langsame Bilder 0.0 ms, MSAA 2, Verdeckung halb True
+ENDE
