@@ -20,7 +20,7 @@ Das Besondere am Projekt: **Fast alles entsteht aus Code.** Gelände, Bauten, Ro
 
 1. Repository klonen:
    ```
-   git clone <Adresse des Repositorys> the-year-2555
+   git clone https://github.com/Vefa14/the-year-2555.git
    ```
 2. Im Unity Hub „Add → Add project from disk“ und den Ordner wählen. Der erste Import dauert einige Minuten.
 3. Unity fragt, ob die **Welt erzeugt** werden soll – bestätigen. Hauptszene und die 16 Abschnitte der Welt liegen nicht im Repository (bis 190 MB je Datei, bei jedem Bau neu geschrieben); sie entstehen in ein bis drei Minuten aus den Editor-Skripten. Später jederzeit über das Menü **Y2555 → Welt erzeugen (nach dem Klonen)**.

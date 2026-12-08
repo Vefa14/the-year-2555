@@ -102,3 +102,4 @@
 - Probelauf „leben“ (17 Prüfungen: Bestand, Größen, Neugier, Besprechung, Formation, Angriff am Vorposten, Verstärkung, Suche, Umkehr am Zuhause, Aufwachen im Bett); Schnellbau `Pipeline.LifeAndWorld` (Roboter, Zeichen, Karte, Abschnitte, Hauptszene in rund 25 s)
 - Leistung in 4K mit dreifacher Roboterzahl unverändert: Landeplatz 19,5 ms, Stadtrand 21,5 ms, Waldmitte 28,9 ms, Zuhause 34,3 ms (Hauptthread 8–12,5 ms, weiter von der Grafikkarte begrenzt)
 - Für die Zusammenarbeit vorbereitet (ROADMAP Z1–Z6): Build für Windows/Linux, Werkzeuge für Bash und PowerShell, Welt entsteht beim ersten Öffnen statt im Repository zu liegen, Zeilenenden- und Ignorierregeln, Persönliches entfernt, README und MITARBEIT
+- Projekt auf GitHub angelegt und hochgeladen (github.com/Vefa14/the-year-2555, Zweig `main`, ein Commit, 1,3 GB)
