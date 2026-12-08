@@ -99,4 +99,4 @@ Texturen, Modelle und Musik aus freien Quellen (CC0, CC BY, SIL OFL) – vollst�
 
 ## Lizenz
 
-Für den eigenen Code und die eigenen Inhalte ist noch keine Lizenz festgelegt – ohne ausdrückliche Erlaubnis also keine Weitergabe außerhalb des Teams. Die Lizenzen der Fremdinhalte gelten unverändert.
+Das Projekt ist öffentlich einsehbar; für den eigenen Code und die eigenen Inhalte ist aber noch keine Lizenz festgelegt – es gilt also: alle Rechte vorbehalten, Weiterverwendung nur mit Erlaubnis. Mitarbeit ist willkommen (siehe [MITARBEIT.md](MITARBEIT.md)). Die Lizenzen der Fremdinhalte gelten unverändert.

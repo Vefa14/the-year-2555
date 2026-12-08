@@ -30,7 +30,7 @@ Alle Unity-Inhalte sind **binär** gespeichert (Editor-Einstellung „Force Bina
 
 ## Ablauf einer Änderung
 
-1. Eigenen Zweig anlegen: `git switch -c thema/kurzer-name`
+1. Eigenen Zweig anlegen: `git switch -c thema/kurzer-name` (wer keine Schreibrechte hat, arbeitet in einer eigenen Kopie – auf GitHub „Fork“ – und stellt von dort den Pull Request)
 2. Ändern, bauen, im Spiel ansehen.
 3. Prüfen: den Probelauf, der zur Änderung passt (`Tools/probelauf.sh leben`, `kampf`, `zuhause` …); vor größeren Zusammenführungen alle (`Tools/alle_laeufe.sh`, rund 20 Minuten). Kein `FEHLER`, kein `FEHLT`.
 4. Einchecken, hochladen, Pull Request stellen. In `PROGRESS.md` eine Zeile ergänzen; neue Aufgaben und Erledigtes in `ROADMAP.md`; Entscheidungen mit Begründung in `DECISIONS.md`.

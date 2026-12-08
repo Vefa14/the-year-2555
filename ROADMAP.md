@@ -255,6 +255,7 @@ Offen nach diesem Durchgang (Leben)
 - [x] Z6 README und MITARBEIT; Titelverzeichnis des Radios ins Repository (`Tools/radio_verzeichnis.json`)
 - [x] Z7 Frischen Klon gegengeprüft (macOS): 1,3 GB, Import + Welt + Build in knapp 6 Minuten, danach keine geänderte Datei; Probeläufe start, leben (17/17), drohne, kampf aus dem Klon gespielt
 - [x] Z7b Nach GitHub übertragen: https://github.com/Vefa14/the-year-2555 (privat angelegt, Zweig `main` hochgeladen)
-- [ ] Z7c Mitarbeitende einladen bzw. Sichtbarkeit festlegen (privat mit Einladungen oder öffentlich)
+- [x] Z7c Sichtbarkeit: öffentlich (ein Link genügt zum Teilen)
+- [ ] Z7d Mitarbeitende mit Schreibrecht einladen (Settings → Collaborators), sobald feststeht, wer mitmacht
 - [ ] Z8 Unter Windows erproben: Öffnen, Bauen, Bild unter Direct3D, PowerShell-Skripte (braucht einen Windows-Rechner oder das Windows-Modul für einen Probe-Build vom Mac aus)
 - [ ] Z9 Lizenz für eigenen Code und eigene Inhalte festlegen
